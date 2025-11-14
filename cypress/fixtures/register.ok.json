@@ -1,0 +1,11 @@
+{
+  "nombre": "Emanuel",
+  "apellido": "Cortez",
+  "dni": "40200111",
+  "email": "ema123@test.com",
+  "telefono": "3512345678",
+  "provincia": "Córdoba",
+  "localidad": "Córdoba",
+  "password": "Password123!",
+  "fechaNacimiento": { "day": "15", "month": "06", "year": "1990" }
+}

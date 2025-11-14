@@ -1,0 +1,11 @@
+{
+  "nombre": "",
+  "apellido": "Cortez",
+  "dni": "abcd",
+  "email": "malemail",
+  "telefono": "123",
+  "provincia": "",
+  "localidad": "",
+  "password": "123",
+  "fechaNacimiento": { "day": "", "month": "", "year": "" }
+}
